@@ -76,7 +76,7 @@ OPEN / CLOSED           YAWNING / NO YAWN
 
 ## Dataset
 
-The project uses four image categories:
+The project uses the [Drowsiness Dataset from Kaggle](https://www.kaggle.com/datasets/dheerajperumandla/drowsiness-dataset), which contains four image categories:
 
 | Category | Description | Images |
 |---|---|---:|
@@ -86,12 +86,16 @@ The project uses four image categories:
 | yawn | Yawning images | 723 |
 | **Total** | | **2,900** |
 
+**Original dataset:** [Drowsiness Dataset – Kaggle](https://www.kaggle.com/datasets/dheerajperumandla/drowsiness-dataset)
+
 The dataset is divided into two binary classification tasks:
 
-- Eye detection: Closed vs. Open
-- Yawn detection: no_yawn vs. yawn
+- **Eye detection:** Closed vs. Open
+- **Yawn detection:** no_yawn vs. yawn
 
 The dataset was split into training, validation, and testing subsets. The test set was kept separate from threshold selection.
+
+The dataset files are not included in this repository. Download the dataset from Kaggle and place the extracted image folders inside the project's `train/` directory.
 
 **Note:** The original dataset images are not included in this repository. Dataset access and redistribution depend on the original dataset's license and source.
 
