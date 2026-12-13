@@ -1,0 +1,30 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Dataset - do not upload original images or local CSV splits
+dataset/
+train/
+
+# Temporary files
+*.log
+*.tmp
+
+# Keep trained model weights and evaluation outputs
+# Do not ignore models/ or outputs/
